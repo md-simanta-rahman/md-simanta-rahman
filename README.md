@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there! I'm Md. Simanta Rahman 👋
 
-<!--
-**md-simanta-rahman/md-simanta-rahman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an MS student in Environmental Science at Gazipur Agricultural University (GAU), Bangladesh. My research focuses on the intersection of microbiology, agriculture, and bioinformatics.
 
-Here are some ideas to get you started:
+### 🔬 Research Interests
+*   **Metagenomics & WGS:** Analyzing microbial communities and genomic data.
+*   **Bioremediation:** Using microbes to detoxify heavy metals (Pb, Cr, Cd).
+*   **Soil Microbiology:** Studying nutrient cycling and plant-microbe interactions.
+*   **Bioinformatics:** Utilizing Linux/Ubuntu for genomic sequence analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+*   **Languages:** Bash, Python (Basic)
+*   **Tools:** Linux command-line (grep, wget, curl), SPSS
+*   **Skills:** 16S rRNA sequencing, Shotgun metagenomics
+
+### 📫 How to reach me
+*   Email: rahmansimanta10@gmail.com
+*   LinkedIn: [md-simanta-rahman](https://www.linkedin.com/in/md-simanta-rahman-69469a344)
